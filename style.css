@@ -3,3 +3,21 @@
 
 /* Functional demo-wallet presentation */
 .history{margin:16px 0;max-height:230px;overflow:auto;border-top:1px solid #ffffff18}.history h3{display:flex;align-items:center;gap:8px;font:600 10px Orbitron;color:#c8a1ec}.history-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid #ffffff12;font-size:10px}.history-row span{display:flex;flex-direction:column;gap:5px}.history-row small{font-size:9px;color:#77758a}.history-row b{color:#d1a0ff;font:600 11px Orbitron}.wallet-panel .balance{max-width:330px;margin-top:18px}
+
+
+/* Game lobby expansion and playable free-demo screens */
+.game{transition:transform .18s ease,border-color .18s ease;cursor:pointer}
+.game:hover{transform:translateY(-4px);border-color:#bd83ff88}
+.game button{position:relative;z-index:1}
+.game-modal{width:min(520px,100%)}
+.demo-game-stage{margin:18px 0;padding:18px;border:1px solid #ffffff1c;border-radius:10px;background:linear-gradient(145deg,#1c1732,#0c1727);text-align:center}
+.demo-game-stage p{margin:12px auto 16px}
+.demo-symbol{margin:10px 0 14px}
+.game-result{padding:13px;border:1px solid #a85cff55;border-radius:8px;background:#a34cff15;color:#ead8ff;text-align:center;font-size:13px;line-height:1.6}
+.demo-score{display:flex;justify-content:space-between;align-items:center;margin-top:14px;color:#aaa8bd;font:600 10px Orbitron;letter-spacing:1px}
+.demo-score b{font-size:18px;color:#d4a5ff}
+.fish-ocean{min-height:155px;border:1px solid #5ab9e688;border-radius:10px;background:radial-gradient(ellipse at 50% 120%,#137aa0 0,transparent 60%),linear-gradient(160deg,#062b48,#07172e 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;overflow:hidden}
+.fish-targets{font-size:29px;letter-spacing:3px;animation:fish-drift 3s ease-in-out infinite alternate}
+.fish-bubbles{color:#8be5ff;font-size:22px;letter-spacing:8px;opacity:.7}
+@keyframes fish-drift{from{transform:translateX(-13px)}to{transform:translateX(13px)}}
+@media(max-width:850px){.games{grid-template-columns:repeat(2,1fr)}}
