@@ -21,3 +21,16 @@
 .fish-bubbles{color:#8be5ff;font-size:22px;letter-spacing:8px;opacity:.7}
 @keyframes fish-drift{from{transform:translateX(-13px)}to{transform:translateX(13px)}}
 @media(max-width:850px){.games{grid-template-columns:repeat(2,1fr)}}
+
+
+/* Dual-coin wallet and compliance status */
+.coin-balances{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.coin-balances .balance{margin:12px 0}
+.red-balance{border:1px solid #e04c75;background:linear-gradient(145deg,#2a1425,#100d18)}
+.red-balance small,.red-balance strong{color:#ff91ad}
+.redemption-status{display:flex;gap:12px;align-items:flex-start;padding:14px;border:1px solid #ffffff24;border-radius:8px;background:#ffffff08;margin:16px 0}
+.redemption-status svg{color:#d2a0ff;flex:none}
+.redemption-status span{display:flex;flex-direction:column;gap:6px}
+.redemption-status b{font:600 10px Orbitron;color:#ff9bb4}
+.redemption-status small{font-size:10px;line-height:1.5;color:#aaa8bd}
+@media(max-width:480px){.coin-balances{grid-template-columns:1fr}}
