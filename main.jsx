@@ -1,6 +1,6 @@
 import React, {useEffect, useState} from 'react';
 import {createRoot} from 'react-dom/client';
-import {Wallet, Menu, X, ArrowDownToLine, ArrowUpFromLine, ShieldCheck, Sparkles, ChevronRight, Clock3} from 'lucide-react';
+import {Wallet, Menu, X, ArrowDownToLine, ArrowUpFromLine, Gift, ShieldCheck, Sparkles, ChevronRight, Clock3} from 'lucide-react';
 import './style.css';
 
 const games = [
